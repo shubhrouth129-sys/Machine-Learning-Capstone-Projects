@@ -40,3 +40,25 @@ Project 2 - Customer Churn Prediction/
 Project 3 - Credit Card Fraud Detection/
     Credit_Card_Fraud_Detection_ML.ipynb
     Credit_Card_Fraud_Detection_ML.pdf
+
+## Project Documentation
+
+Each project folder contains:
+
+- The Jupyter Notebook containing the Python code, analysis, visualizations, and model results.
+- A PDF version of the completed project for convenient review.
+
+### Then
+
+Scroll to the bottom and select:
+
+**Commit changes**
+
+Keep:
+
+> **Commit directly to the `main` branch**
+
+Commit message:
+
+```text
+Update project documentation
